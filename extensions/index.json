@@ -7,7 +7,7 @@
       "id": "combiner_setup",
       "name": "Combiner Setup",
       "tagline": "Create procedural collection setups with a Combiner modifier",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "add-on",
       "maintainer": "Yurii Lobus <yurii@mightycanvas.com>",
       "license": [
@@ -18,8 +18,8 @@
         "Pipeline"
       ],
       "archive_url": "./combiner_setup.zip",
-      "archive_size": 15372,
-      "archive_hash": "sha256:335848ded666147f160ef8f8abc1e3b11bcb8139f3c28ffb04cd4d3b1f8c23a8"
+      "archive_size": 16561,
+      "archive_hash": "sha256:13f372342b7e0336464f7043e5ac54521bf6961d80e12651648e16ef33f521cf"
     },
     {
       "schema_version": "1.0.0",
