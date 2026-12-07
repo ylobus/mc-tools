@@ -26,7 +26,7 @@
       "id": "mc_toolbox",
       "name": "MC Tools",
       "tagline": "Hub menu for MightyCanvas tools and shared UI actions",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "type": "add-on",
       "maintainer": "Yurii Lobus <yurii@mightycanvas.com>",
       "license": [
@@ -37,8 +37,8 @@
         "User Interface"
       ],
       "archive_url": "./mc_toolbox.zip",
-      "archive_size": 17882,
-      "archive_hash": "sha256:e1dc2596b7b959e009b949b95da9397fc284495b6f7f75f79a1b2d222266511e"
+      "archive_size": 18668,
+      "archive_hash": "sha256:9ce184f0b471e8a0048436dc2f6c5ea571ce18e3ac4326cd74cd3cbb6af9dad2"
     },
     {
       "schema_version": "1.0.0",
